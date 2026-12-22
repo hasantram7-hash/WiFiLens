@@ -66,7 +66,7 @@ object WifiUtils {
         if (capabilities.isBlank()) return "Unknown"
         val upper = capabilities.uppercase()
         val hasWpa3 = upper.contains("SAE") || upper.contains("WPA3")
-        val hasWpa2 = upper.contains("WPA2") || upper.contains("RSN")
+        val hasWpa2 = upper.contains("WPA2") || (upper.contains("RSN") && !hasWpa3 && !hasOwe)
         val hasWpa = upper.contains("WPA-") || upper.contains("[WPA]")
         val hasWep = upper.contains("WEP")
         val hasOwe = upper.contains("OWE")
