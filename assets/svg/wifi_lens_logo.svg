@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5AC8FA"/>
+      <stop offset="100%" stop-color="#0A84FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <!-- Lens ring -->
+  <circle cx="48" cy="48" r="24" fill="none" stroke="url(#accent)" stroke-width="5.5"/>
+  <!-- Lens handle -->
+  <line x1="65.5" y1="65.5" x2="80" y2="80" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Subtle glass highlight -->
+  <path d="M 33 37 A 18 18 0 0 1 46 30" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- WiFi arcs inside lens -->
+  <path d="M 35 45.5 A 18 18 0 0 1 61 45.5" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M 40 50.5 A 11.5 11.5 0 0 1 56 50.5" fill="none" stroke="#5AC8FA" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="48" cy="56.5" r="2.8" fill="#FFFFFF"/>
+</svg>

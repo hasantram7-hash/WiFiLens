@@ -1,0 +1,37 @@
+# Gradle files
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+.externalNativeBuild/
+.cxx/
+captures/
+*.hprof
+
+# Keystores and signing secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+
+# Generated APKs / AABs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Kotlin / KSP
+.kotlin/
+
+# Logs and temporary files
+*.log
+*.tmp

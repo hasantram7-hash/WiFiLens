@@ -1,0 +1,8 @@
+<resources>
+    <color name="splash_bg_light">#F2F5F9</color>
+    <color name="splash_bg_dark">#0D1624</color>
+    <color name="brand_cyan">#35D8CE</color>
+    <color name="brand_blue">#438CF4</color>
+    <color name="text_primary_light">#172B42</color>
+    <color name="text_secondary_light">#718096</color>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">WiFi Lens</string>
+    <string name="app_tagline">Pro Gaming Network &amp; WiFi Analyzer</string>
+    <string name="developer_credit">Developed by Hem Narayan</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_settings">Settings</string>
+    <string name="hidden_network">Hidden Network</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="channel_estimate_disclaimer">Congestion and overlap estimates are calculated from visible broadcast scan results only. Hidden or non-broadcasting networks cannot be observed.</string>
+</resources>

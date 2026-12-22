@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Frosted rounded hexagon tile -->
+    <path
+        android:pathData="M52,12 Q60,8 68,12 L100,30 Q108,35 108,44 L108,76 Q108,85 100,90 L68,108 Q60,112 52,108 L20,90 Q12,85 12,76 L12,44 Q12,35 20,30 Z"
+        android:fillColor="#F4F8FD"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Outer cyan concentric lens ring -->
+    <path
+        android:pathData="M60,60m-34,0a34,34 0,1 1,68 0a34,34 0,1 1,-68 0"
+        android:fillColor="#00000000"
+        android:strokeWidth="5.5"
+        android:strokeColor="#35D8CE" />
+    <!-- Bottom-right indigo/violet arc accent -->
+    <path
+        android:pathData="M94,60A34,34 0,0 1,35.9 84"
+        android:fillColor="#00000000"
+        android:strokeWidth="5.5"
+        android:strokeColor="#6B7CFF"
+        android:strokeLineCap="round" />
+    <!-- Inner filled blue aperture -->
+    <path
+        android:pathData="M60,60m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0"
+        android:fillColor="#438CF4" />
+    <!-- WiFi outer arc -->
+    <path
+        android:pathData="M44,57A22,22 0,0 1,76 57"
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.92"
+        android:strokeLineCap="round" />
+    <!-- WiFi inner arc -->
+    <path
+        android:pathData="M49,64A15,15 0,0 1,71 64"
+        android:fillColor="#00000000"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Center dot -->
+    <path
+        android:pathData="M60,72m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"
+        android:fillColor="#FFFFFF" />
+</vector>

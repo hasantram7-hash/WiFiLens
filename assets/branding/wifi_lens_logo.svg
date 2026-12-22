@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
+  <defs>
+    <linearGradient id="tileBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF4FC"/>
+    </linearGradient>
+    <linearGradient id="lensGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35D8CE"/>
+      <stop offset="52%" stop-color="#438CF4"/>
+      <stop offset="100%" stop-color="#6B7CFF"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#438CF4" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <!-- Frosted rounded hexagon tile matching approved reference -->
+  <path d="M52 10 Q60 6 68 10 L101 29 Q109 34 109 43 L109 77 Q109 86 101 91 L68 110 Q60 114 52 110 L19 91 Q11 86 11 77 L11 43 Q11 34 19 29 Z"
+        fill="url(#tileBg)" stroke="#FFFFFF" stroke-width="2.5" filter="url(#softShadow)"/>
+  <!-- Outer glowing gradient lens ring -->
+  <circle cx="60" cy="60" r="35" fill="none" stroke="url(#lensGrad)" stroke-width="5.5"/>
+  <!-- Inner translucent lens aperture -->
+  <circle cx="60" cy="60" r="27" fill="url(#lensGrad)" fill-opacity="0.92"/>
+  <!-- Concentric WiFi arcs inside the lens -->
+  <path d="M44 57 A22 22 0 0 1 76 57" fill="none" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="4" stroke-linecap="round"/>
+  <path d="M49 64 A15 15 0 0 1 71 64" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Center signal dot -->
+  <circle cx="60" cy="72" r="4" fill="#FFFFFF"/>
+  <!-- Subtle cyan arc highlight on top-left rim -->
+  <path d="M36 44 A29 29 0 0 1 58 31" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

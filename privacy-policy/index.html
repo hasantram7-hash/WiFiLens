@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — WiFi Lens</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #F2F5F9;
+      color: #172B42;
+      line-height: 1.6;
+      padding: 28px 16px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid #E2ECF7;
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 10px 28px rgba(23, 43, 66, 0.06);
+    }
+    h1 { margin-top: 0; color: #172B42; }
+    h2 { margin-top: 24px; color: #172B42; font-size: 1.15rem; }
+    p, li { color: #475569; }
+    .meta { color: #718096; font-size: 0.92rem; margin-bottom: 20px; }
+    .accent { color: #438CF4; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — WiFi Lens</h1>
+    <p class="meta">Pro Gaming Network &amp; WiFi Analyzer • Developer: Hem Narayan • Last Updated: December 2026</p>
+
+    <p>This Privacy Policy describes how the <strong>WiFi Lens</strong> Android application handles information on your device and when communicating with diagnostic endpoints or third-party advertising services.</p>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>WiFi Lens stores scan history, saved favorite networks, and user preferences (theme mode, monitor interval, and display toggles) locally on your device using Android Room and DataStore. You can delete saved scan history at any time from the History screen.</p>
+
+    <h2>2. Android Permissions</h2>
+    <ul>
+      <li><strong>Nearby WiFi Devices (Android 13+)</strong> and <strong>Location (Android 8–12 or SSID/BSSID access)</strong>: Required by Android to read nearby WiFi scan results and active connection metadata.</li>
+      <li><strong>WiFi &amp; Network State / Internet</strong>: Used to inspect connection info, run diagnostics, benchmark DNS, and load optional ads when consented.</li>
+      <li><strong>Notifications (Optional)</strong>: Used only if you enable signal alerts on supported Android versions.</li>
+    </ul>
+    <p>WiFi Lens does <strong>not</strong> request contacts, SMS, microphone, or camera permissions.</p>
+
+    <h2>3. Network Diagnostics &amp; Local Discovery</h2>
+    <p>When you manually run Network Diagnostics, DNS Benchmark, or Gaming/TCP Tester, WiFi Lens sends direct TCP/DNS requests to your gateway or the host you select (for example, <code>1.1.1.1</code>, <code>8.8.8.8</code>, <code>9.9.9.9</code>, or a custom endpoint you enter). LAN Device Discovery uses Android's native <code>NsdManager</code> (mDNS/DNS-SD) strictly on your local WiFi network.</p>
+
+    <h2>4. Third-Party Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+    <p>WiFi Lens integrates the <span class="accent">Google Mobile Ads SDK (AdMob)</span> and <span class="accent">Google User Messaging Platform (UMP)</span>. Subject to your consent choices and applicable regional regulations, Google may collect and process advertising identifiers, IP-derived approximate location, device/app diagnostic information, and ad interaction data.</p>
+    <p>Advertising initialization occurs only after consent requirements are evaluated via UMP. Where required, you can update your advertising consent choices from <strong>Settings &rarr; Ad Privacy Choices</strong>.</p>
+    <p>Review Google's privacy policy here: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+    <h2>5. Data Sharing, Retention &amp; Deletion</h2>
+    <p>The developer does not operate a backend server that receives your WiFi scan history or saved network lists. Local data remains on your device until you delete it inside the app, clear app storage, or uninstall WiFi Lens. Data processed by Google AdMob is governed by Google's retention and privacy policies.</p>
+
+    <h2>6. Contact &amp; Updates</h2>
+    <p>For questions about this Privacy Policy, please use the contact channel published alongside the official repository or app store listing. This policy may be updated when app features or third-party SDKs change.</p>
+  </main>
+</body>
+</html>

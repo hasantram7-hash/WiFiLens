@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.WiFiLens" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/splash_bg_light</item>
+    </style>
+
+    <style name="Theme.WiFiLens.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_bg_light</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.WiFiLens</item>
+    </style>
+</resources>

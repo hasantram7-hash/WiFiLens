@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Antennas -->
+    <path
+        android:pathData="M32,58L26,24M60,52L60,18M88,58L94,24"
+        android:strokeWidth="4.5"
+        android:strokeColor="#438CF4"
+        android:strokeLineCap="round" />
+    <!-- Isometric top face -->
+    <path
+        android:pathData="M18,68L60,50L102,68L60,86Z"
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeColor="#35D8CE" />
+    <!-- Left body face -->
+    <path
+        android:pathData="M18,68L60,86L60,100L18,82Z"
+        android:fillColor="#E3ECF7"
+        android:strokeWidth="2"
+        android:strokeColor="#CBD5E1" />
+    <!-- Right body face -->
+    <path
+        android:pathData="M102,68L60,86L60,100L102,82Z"
+        android:fillColor="#D4E2F3"
+        android:strokeWidth="2"
+        android:strokeColor="#CBD5E1" />
+    <!-- Status LED dots -->
+    <path
+        android:pathData="M34,82m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"
+        android:fillColor="#35D8CE" />
+    <path
+        android:pathData="M45,86.5m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"
+        android:fillColor="#438CF4" />
+    <!-- Signal arcs above center antenna -->
+    <path
+        android:pathData="M46,16A18,18 0,0 1,74 16"
+        android:strokeWidth="3"
+        android:strokeColor="#35D8CE"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>
