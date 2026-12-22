@@ -16,7 +16,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 data class AssistantUiState(
-    val connected: ConnectedWifiInfo = ConnectedWifiInfo(),
+    val connected: ConnectedWifiInfo,
     val recommendations: List<SmartRecommendation> = emptyList(),
     val isCheckingLatency: Boolean = false,
     val measuredLatencyMs: Double? = null,
@@ -28,7 +28,7 @@ class AssistantViewModel(
     private val gamingToolkitRepository: GamingToolkitRepository
 ) : ViewModel() {
 
-    private val _uiState = MutableStateFlow(AssistantUiState())
+    private val _uiState = MutableStateFlow(AssistantUiState(connected = wifiRepository.connectedWifi.value))
     val uiState: StateFlow<AssistantUiState> = _uiState.asStateFlow()
 
     init {
