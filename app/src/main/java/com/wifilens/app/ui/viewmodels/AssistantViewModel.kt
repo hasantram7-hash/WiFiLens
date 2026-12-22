@@ -33,7 +33,7 @@ class AssistantViewModel(
 
     init {
         viewModelScope.launch {
-            combine(wifiRepository.connectedWifi, wifiRepository.nearbyNetworks) { connected, nearby ->
+            combine(wifiRepository.connectedWifi, wifiRepository.networks) { connected, nearby ->
                 val summary = if (nearby.isNotEmpty()) ChannelAnalyzer.analyze(nearby, connected.band) else null
                 connected to summary
             }.collect { (connected, summary) ->
@@ -55,7 +55,7 @@ class AssistantViewModel(
             _uiState.update { it.copy(isCheckingLatency = true) }
             val probe = gamingToolkitRepository.probeTcpTarget("1.1.1.1", 53, samples = 4)
             val connected = wifiRepository.connectedWifi.value
-            val nearby = wifiRepository.nearbyNetworks.value
+            val nearby = wifiRepository.networks.value
             val summary = if (nearby.isNotEmpty()) ChannelAnalyzer.analyze(nearby, connected.band) else null
             val recs = SmartAssistant.generate(
                 connected = connected,
